@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solane — Fashion Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="app-info">
+      <h2>Solane</h2>
+      <div class="notification">
+        <i class="fas fa-bell"></i>
+        <span class="badge">1</span>
+      </div>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search anything..." id="searchBar">
+      <i class="fas fa-search" id="searchBtn"></i>
+    </div>
+  </header>
+  
+  <!--  Categories  -->
+  <section class="categories">
+    <button class="cat-btn active" data-cat="all">All</button>
+    <button class="cat-btn" data-cat="men">Men</button>
+    <button class="cat-btn" data-cat="women">Women</button>
+    <button class="cat-btn" data-cat="kids">Kids</button>
+  </section>
+  
+  <!--   Products modal  -->
+  <div id="productGrids"></div>
+  
+  
+  
+  <nav class="navbar">
+    <button class="home-nav active-btn">
+      <i class="fa-solid fa-house"></i>
+      <span>Home</span>
+    </button>
+    <button class="bookmark-nav">
+      <i class="fa-solid fa-heart"></i>
+      <span>Bookmark</span>
+      <div id="bookmark-num"></div>
+    </button>
+    <button class="cart-nav">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span>Cart</span>
+      <div id="cart-num"></div>
+    </button>
+    <button class="user-nav">
+      <i class="fa-solid fa-user"></i>
+      <span>Profile</span>
+    </button>
+    
+  </nav>
+  <div class="intro">
+    <button class="close-intro">×</button>
+    <span id="introMsg">
+    Welcome to Solane — where style speaks before you do...
+    </span>
+    <button id="readMoreBtn">Read More</button>
+  </div>
+  
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
